@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curso de Inglês Ao Vivo</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#111;
+      color:white;
+      line-height:1.6;
+    }
+
+    .hero{
+      min-height:100vh;
+      background:linear-gradient(135deg,#111,#1b1b1b,#222);
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    h1{
+      font-size:3rem;
+      margin-bottom:20px;
+    }
+
+    h1 span, .green{
+      color:#39ff14;
+    }
+
+    .hero p{
+      max-width:700px;
+      font-size:1.2rem;
+      color:#ddd;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      background:#39ff14;
+      color:#111;
+      padding:18px 40px;
+      border-radius:50px;
+      text-decoration:none;
+      font-weight:bold;
+      font-size:1.1rem;
+      display:inline-block;
+      transition:0.3s;
+      box-shadow:0 0 20px rgba(57,255,20,0.5);
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    .section{
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    .section h2{
+      font-size:2.3rem;
+      margin-bottom:30px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .card{
+      background:#1b1b1b;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.4);
+    }
+
+    .card h3{
+      color:#39ff14;
+      margin-bottom:15px;
+    }
+
+    .price{
+      background:#ff4747;
+      text-align:center;
+      padding:80px 20px;
+    }
+
+    .price-box{
+      background:white;
+      color:#111;
+      max-width:500px;
+      margin:auto;
+      padding:40px;
+      border-radius:25px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .price-box h2{
+      margin-bottom:20px;
+      font-size:2rem;
+    }
+
+    .old{
+      text-decoration:line-through;
+      color:#777;
+      font-size:1.3rem;
+    }
+
+    .new{
+      font-size:3rem;
+      font-weight:bold;
+      color:#111;
+      margin:20px 0;
+    }
+
+    .faq{
+      max-width:900px;
+      margin:auto;
+      text-align:left;
+    }
+
+    .faq-item{
+      background:#1b1b1b;
+      margin-bottom:15px;
+      padding:20px;
+      border-radius:15px;
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:#999;
+      background:#0d0d0d;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <h1>Aprenda <span>Inglês</span> de Verdade</h1>
+    <p>
+      Curso completo com aulas ao vivo, conversação real,
+      material premium e suporte exclusivo.
+    </p>
+    <a class="btn" href="https://wa.me/5581986721789" target="_blank">
+      QUERO APRENDER
+    </a>
+  </section>
+
+  <section class="section">
+    <h2>Por que escolher nosso curso?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Aulas ao Vivo</h3>
+        <p>Aprenda com professor em tempo real e tire dúvidas na hora.</p>
+      </div>
+
+      <div class="card">
+        <h3>Conversação</h3>
+        <p>Treine pronúncia, fala e escuta para falar naturalmente.</p>
+      </div>
+
+      <div class="card">
+        <h3>Certificado</h3>
+        <p>Receba certificado ao finalizar o curso.</p>
+      </div>
+
+      <div class="card">
+        <h3>Suporte no WhatsApp</h3>
+        <p>Ajuda rápida sempre que precisar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>O que você vai conseguir</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Falar com confiança</h3>
+        <p>Aprenda a conversar em viagens, trabalho e internet.</p>
+      </div>
+
+      <div class="card">
+        <h3>Mais oportunidades</h3>
+        <p>Melhore currículo e consiga melhores empregos.</p>
+      </div>
+
+      <div class="card">
+        <h3>Entender filmes e músicas</h3>
+        <p>Aprenda inglês do jeito mais divertido.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="price">
+    <div class="price-box">
+      <h2>Oferta Especial</h2>
+      <p class="old">De R$ 997,00</p>
+      <p class="new">12x de R$ 49,90</p>
+      <a class="btn" href="https://wa.me/5581986721789" target="_blank">
+        QUERO APRENDER
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Perguntas Frequentes</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>Preciso saber inglês básico?</h3>
+        <p>Não. O curso vai do zero ao avançado.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>As aulas são ao vivo?</h3>
+        <p>Sim, com professor e suporte direto.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Tem certificado?</h3>
+        <p>Sim, certificado incluso.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero" style="min-height:60vh;">
+    <h1>Seu futuro começa <span>agora</span></h1>
+    <p>
+      Não perca a chance de aprender inglês e mudar sua vida.
+    </p>
+    <a class="btn" href="https://wa.me/5581986721789" target="_blank">
+      QUERO APRENDER
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Curso de Inglês | Todos os direitos reservados
+  </footer>
+
+</body>
+  </html>
